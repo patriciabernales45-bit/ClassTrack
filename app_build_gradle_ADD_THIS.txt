@@ -1,0 +1,18 @@
+Open:  Gradle Scripts  ->  build.gradle.kts (Module :app)
+Find the block   dependencies {
+and paste these lines INSIDE it (anywhere between the { and the }):
+
+    // screens + navigation + ViewModel
+    implementation("androidx.navigation:navigation-compose:2.8.4")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+    // talking to the PHP/MySQL server
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.google.code.gson:gson:2.11.0")
+    // reading the COR photo + camera document scanner
+    implementation("com.google.mlkit:text-recognition:16.0.0")
+    implementation("com.google.android.gms:play-services-mlkit-document-scanner:16.0.0")
+
+(If your file is the older build.gradle with single quotes, use the same text but with
+ implementation 'group:name:version'  style.)
+
+Then click "Sync Now" at the top of the screen.
